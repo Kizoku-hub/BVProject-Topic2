@@ -1,0 +1,20 @@
+Bruce Vu Project - Topic 2
++ Open Rocket (Check).
+- Fuel: Solid propellant.
+- Estimate structure requirements.
+- Do not need to calculate everything. Research and design in general. If need to calculate, list all the thing.
+- How rocket propulsion system work.
+- Base on the data on topic 1 (attitude < 100km).
++ Research Richard Nakka.
+- Mainly focus on requirements
+
+Note
+- Write your own report, but one final report.
+
+weak 1
+- Mission: Instruments testing.
+- Payload: ~40kg
+- Apogee: ~85km
+- Total flight time: ~11min
+- Budget: 100,000
+- Fuel: Solid propellant.
