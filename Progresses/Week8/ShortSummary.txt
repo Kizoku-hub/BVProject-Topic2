@@ -1,0 +1,9 @@
+Rocket fins are aerodynamic surfaces installed near the rear of the rocket. Their main function is to provide passive aerodynamic stability.
+
+When the rocket experiences an angular disturbance, the airflow creates pressure differences over the fins. This generates normal-force contributions perpendicular to the relative airflow. Because the fins are located near the rear, these forces contribute to a restoring moment around the centre of gravity. This moment tends to align the rocket with the relative airflow.
+
+During initial acceleration, the aerodynamic effect is relatively small because the rocket's velocity is low. As the rocket accelerates, dynamic pressure increases, making the fins more effective. After motor burnout, the fins continue to stabilize the rocket during the coast phase, but their effect gradually decreases as the rocket slows down. Near apogee, their aerodynamic contribution becomes very small.
+
+However, fins also generate drag. Therefore, their dimensions must balance aerodynamic stability and drag.
+
+The main parameters are fin span, root chord, tip chord, sweep angle, and planform area. Their dimensions should be selected according to the body diameter, centre of gravity, centre of pressure, and required static margin.
