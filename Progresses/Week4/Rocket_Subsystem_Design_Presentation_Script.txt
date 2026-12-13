@@ -1,0 +1,116 @@
+ROCKET SUBSYSTEM PACKAGING & FIN DESIGN
+Presentation Script
+
+======================================================================
+PART 1 — OVERALL LAYOUT AND DESIGN LOGIC
+
+SUMMARY / INTRODUCTION
+The design organizes the rocket into functional sections from front to rear: nose and payload, avionics, recovery, a body transition, propulsion, and the tail-fin/nozzle area. This arrangement separates scientific equipment, control electronics, recovery hardware, and the motor while allowing their mass and packaging to influence overall stability.
+
+DETAILED EXPLANATION
+The nose and fairing form the forward external shape and protect the payload. The payload bay provides a physical envelope for scientific equipment. Immediately behind it, the avionics bay holds flight electronics. The recovery bay stores parachutes and lines. A transition joins the 130 mm forward body to the 180 mm aft body. The propulsion bay contains the solid-motor concept, while the aft fin/nozzle structure supports aerodynamic stability and exhaust expansion.
+
+The FreeCAD model’s object labels include Rocket, Stage, NoseCone, upper body tube, Payload, Recovery, Lower body tube, EngineBlock, Transition, Motor mount, Avionic, flight computers A and B, IMU Module, Battery module, safety switch, and FinCan. These labels support the interpretation of the model as a component-layout assembly; labels alone do not prove that every part is fully dimensioned or validated.
+
+Engineering fields involved: systems engineering, mechanical design, aerospace structures, aerodynamics, propulsion, avionics, and recovery-system design. Interfaces between fields matter: moving a component changes the centre of gravity, while changing body diameter affects packaging, drag and structural interfaces.
+
+======================================================================
+PART 2 — NOSE / FAIRING, PAYLOAD BAY, AND AVIONICS BAY
+
+SUMMARY / INTRODUCTION
+The forward body is based on a 130 mm diameter. The nose-cone fineness ratio is 3.85 intended to fall within 3.5 - 4 to reduce wave drag over the specified flight Mach 3 - 4. The Von Kármán (LD-Haack series) mathematical profile is selected because it provides low pressure drag among axisymmetric shapes with the same fineness ratio.
+The payload has dimensions of 80 mm in diameter and 120 mm in length with 1.33 kg weight. It is installed inside the rocket's 130 mm-diameter forward body section. The payload bay must provide sufficient clearance for mounting hardware, wiring, shock isolation and thermal protection while keeping the payload securely positioned during flight. The avionics bay is positioned immediately behind the payload to place the static mass toward the front of the rocket, helping move the center of gravity (CG) forward. The bay must be long enough to accommodate a sliding equipment tray (sled) containing redundant flight computers, an inertial measurement unit (IMU), a LiFePO4 Lithium Iron Phosphate battery and an externally accessible safety switch.
+
+DETAILED EXPLANATION
+Nose / fairing:
+The document identifies a base diameter of 130 mm and proposes a Von Kármán / LD-Haack profile. Such profiles are used in axisymmetric nose design to manage drag for a given fineness ratio. The exact fineness ratio and Mach range are not readable in the source, so a quantitative drag claim cannot be checked from this file alone. Actual drag also depends on Mach number, surface finish, nose length, Reynolds number and surrounding body geometry.
+
+Payload bay:
+The payload dimensions define the space occupied by the scientific equipment. Its 80 mm diameter determines the required radial clearance inside the body, while its 120 mm length determines the axial space needed along the rocket's longitudinal axis.
+If the stated 130 mm body diameter were also the usable internal diameter, the nominal diametral clearance would be: 130 mm − 80 mm = 50 mm
+For a centred payload, this corresponds to 25 mm of radial clearance on each side. However, this is only a preliminary geometric estimate. The actual clearance will depend on the body wall thickness, internal structure, mounting rails, fasteners, wiring and any protective materials.
+The 120 mm payload length must also be considered when determining the available length of the payload bay and the positions of adjacent components. Adequate clearance is needed for assembly and to prevent unwanted movement under launch acceleration and vibration.
+The payload's mass and longitudinal position affect the rocket's centre of gravity. Therefore, payload packaging is not only a mechanical-design problem; it also influences flight stability, structural loading and the arrangement of the avionics and recovery systems.
+
+Avionics bay:
+The bay is placed immediately behind the payload to help move static mass forward and raise the centre of gravity. The model labels show two flight computers (A and B), an IMU module, a battery module and a safety switch. A sled/tray arrangement can make components easier to mount and service. Redundancy only improves reliability if the electrical architecture, power supply, sensor interfaces and failure modes are designed appropriately.
+
+Relevant theory and dependencies:
+Centre of gravity is the mass-weighted average position of all components. Static stability also depends on the centre of pressure; the centre of gravity should be forward of the centre of pressure by a suitable margin for the intended flight conditions. Electronics performance can be affected by vibration, shock, temperature, electromagnetic interference, battery voltage and wiring quality. The supplied source does not include enough mass-position data to calculate a stability margin.
+
+======================================================================
+PART 3 — RECOVERY BAY AND BODY TRANSITION
+
+SUMMARY / INTRODUCTION
+The recovery concept uses dual deployment: a drogue parachute and a main parachute (with a deployed diameter of 1.5 m), and 10 m Kevlar shock cords require 1.8 - 2 liters sufficient volume for packing. The cylindrical recovery bay section, approximately 126 mm diameter, 400 mm long, and 5 litres of geometric volume, is intended to provide usable volume and an appropriate packing compression level so that the parachutes can deploy smoothly without becoming jammed. The transition connects the 130 mm-diameter forward section to the 180 mm-diameter aft section. In aerodynamics, the transition’s cone angle must be below 8 degree, while our transition is 7.1 degree, to allow the external airflow to follow the surface rather than separate from it. Ensuring the external airflow adheres to the surface, preventing the formation of recirculating vortices that would otherwise cause a pressure drop and an increase in drag downstream of the joint.
+
+DETAILED EXPLANATION
+Recovery bay:
+The recovery bay has a specified diameter of 126 mm and a length of 400 mm. These dimensions define the cylindrical space available for the recovery equipment.
+Assuming these are the internal dimensions, the nominal geometric volume is 0.00499 m3
+This is approximately 4.99 litres of geometric volume. The actual usable packing volume will be lower because of internal structures, bulkheads, attachment hardware and the space required for the recovery system to deploy without obstruction.
+The assumption that both dimensions are internal must be verified. If 126 mm is the external diameter, the usable internal diameter will be smaller.
+
+Parachute packaging and deployment:
+The recovery system consists of a drogue parachute and a main parachute. The main parachute has a specified diameter of 1.5 m when deployed; this is different from the 126 mm diameter of the recovery compartment in which it is packed.
+The recovery bay must accommodate both parachutes in their packed states, along with the Kevlar shock cords and any deployment hardware. Whether the equipment fits cannot be confirmed from the compartment dimensions alone; the packed dimensions of the actual parachutes and hardware are also required.
+In a dual-deployment system, the drogue parachute generally helps control descent and stabilise the vehicle after the initial flight phase. The main parachute is deployed later to reduce the descent speed for recovery. The actual deployment sequence and altitudes depend on the mission design.
+
+Factors affecting recovery performance
+Recovery performance depends on the packed volume, parachute design, deployment conditions, total recovered mass and aerodynamic drag. Opening loads also depend on deployment speed and the parachute's inflation behaviour. Therefore, the main parachute's 1.5 m diameter alone is not sufficient to determine the final descent speed or deployment loads.
+
+Body transition:
+The body transition connects the 130 mm-diameter forward body to the 180 mm-diameter aft body. Its geometry affects the external airflow and the structural connection between the two sections. The transition length and cone angle should be checked against the final CAD geometry and aerodynamic requirements.
+
+======================================================================
+PART 4 — PROPULSION BAY AND NOZZLE
+
+SUMMARY / INTRODUCTION
+Reaching the target altitude with a single-stage configuration requires over 1,900 m/s total velocity change. With the assumed specific impulse of the Ammonium Perchlorate Composite Propellant APCP solid propellant, it states a propellant fraction of 72–75% of liftoff mass. The required propellant quantity about 60 kg, combined with the assumed propellant density about 1.7 g/cm^3, determines the combustion-chamber volume with diamaeter = 160 mm and 1,950 mm long just enough to contain the hollow BATES propellant grain.
+The nozzle, 300mm, long is intended to maintain thrust efficiency as the rocket ascends into thinner atmospheric layers (P < 0.4 Pa). The aft section also transfers bending and shear loads from the fin roots into the rocket’s structural frame.
+
+DETAILED EXPLANATION
+Propulsion bay:
+The Tsiolkovsky ideal rocket equation relates ideal velocity change to effective exhaust velocity and the ratio between initial and final vehicle mass. It is a useful first-order sizing relation, but it does not by itself predict apogee. Real flight performance is reduced by gravity losses, aerodynamic drag, thrust variation and trajectory effects. A defensible apogee calculation also needs the complete mass breakdown, propellant mass, specific impulse, thrust-time curve, burn duration, drag model and launch conditions.
+
+The 72–75% propellant fraction is a claim made in the supplied document. It cannot be independently verified from the information visible in the file because total liftoff mass, dry mass, specific impulse and trajectory inputs are not fully provided. The source also states a 160 mm motor-casing diameter and a BATES-style hollow grain concept, but the propellant mass, density and grain length values are not readable in the extracted document.
+
+Nozzle:
+The nozzle expansion ratio is intended to maintain useful thrust as ambient pressure decreases with altitude. Nozzle performance depends on chamber pressure, throat area, exit area, exhaust properties and ambient pressure. The document does not provide the numerical expansion ratio or enough motor data to calculate nozzle efficiency.
+
+Engineering dependencies:
+Propulsion sizing affects the whole vehicle: propellant mass changes the centre of gravity during burn, motor dimensions determine aft-body packaging, and thrust and acceleration loads affect the fins and airframe. Motor and nozzle values should be validated together with structural and stability models rather than treated as independent dimensions.
+
+======================================================================
+PART 5 — TAIL-FIN GEOMETRY
+
+SUMMARY / INTRODUCTION
+Four symmetric fins instead of three: A four-fin configuration is intended to provide aerodynamic behavior that is independent of the rocket’s roll angle, helping it respond consistently about the pitch and yaw axes. The four-fin cross arrangement is also intended to match the geometry of a standard four-pronged launch rail and its guide slots.
+Clipped-delta fin shape: Conventional sharp triangular fins have thin tips that may be susceptible to bending oscillations and aeroelastic flutter at supersonic speeds (mach > 3). Truncating the fin tips (Tipchord = 100 mm) is intended to reduce tip vibration and increase the effective area available to generate aerodynamic forces, without making the fins excessively wide and interfering with the launch platform.
+Root chord length (300 mm): A longer fin root chord increases the contact area over which shear stresses are transferred to the rocket body during high launch acceleration. This helps reduce the risk of fin-root cracking or failure caused by bending moments.
+Fin span (140 mm) and sweep angle (180 mm): According to the analytical Barrowman method, the combination of fin sweep and span is intended to generate sufficient aerodynamic force to move the center of pressure (CP) to 295 - 300 cm. This is intended to maintain an adequate static stability margin even when the propellant-filled motor at the rear shifts the rocket’s center of gravity (CG) backward, the static margin does not fall below the safe threshold of 1.5 calibers.
+Fin thickness (4 mm) and rounded edges: The fin thickness is selected to provide a thickness-to-root-chord ratio of approximately 1.33% intended to suit the specified supersonic flow regime, help resist thermal deformation caused by aerodynamic heating, and keep wave drag low.
+
+DETAILED EXPLANATION
+Four-fin arrangement:
+Four fins arranged symmetrically can provide aerodynamic restoring forces in both pitch and yaw and can be compatible with a four-point rail or guide arrangement. Actual stability depends on the full geometry, alignment, mass properties and flow conditions; fin count alone does not guarantee stability.
+
+Clipped-delta planform:
+The document argues that clipping the tip avoids an extremely thin, flexible point and retains useful fin area without excessive span. Aeroelastic flutter is an interaction between aerodynamic forces, structural stiffness and mass distribution. It depends on speed, air density, fin material, thickness, planform and attachment stiffness. The source’s Mach-number expression is blank, so a flutter threshold cannot be established from the supplied document.
+
+Root chord and structural load:
+A larger root chord can spread loads over a greater attachment area and reduce local stress concentration. The fins experience aerodynamic force and bending moment; those loads pass through the fin roots into the fin can and body structure. The structure must also withstand launch acceleration and vibration.
+
+Span, sweep and stability:
+The source refers to Barrowman-style analytical methods to estimate aerodynamic forces and the centre of pressure. Fin span and sweep contribute to the centre-of-pressure location. Static stability is commonly described by the distance between the centre of gravity and centre of pressure, often expressed as a stability margin in body diameters. The document does not provide all fin dimensions, centre-of-gravity positions or a calculated margin, so the stated stability intent remains to be verified.
+
+Thickness:
+The source gives t/Cr approximately 1.33% and mentions rounded edges. Thickness influences stiffness, thermal robustness and aerodynamic drag. Whether 1.33% is structurally adequate depends on material, fin dimensions, attachment details, load cases and manufacturing quality. A complete check should consider structural stress and aeroelastic response, not just the ratio.
+
+======================================================================
+SOURCE LIST
+Technical background references for follow-up study (these support the named methods; they were not used to fill missing project values):
+1. Barrowman, J. S. (1967), “The Practical Calculation of the Aerodynamic Characteristics of Slender Finned Vehicles,” AIAA / University of Maryland.
+2. Sutton, G. P., and Biblarz, O., Rocket Propulsion Elements, Wiley — rocket equation, solid motors and nozzle fundamentals.
+3. Anderson, J. D., Modern Compressible Flow, McGraw-Hill — compressible aerodynamics and flow behaviour.
+4. Niskanen, S., Development of an Open Source Model Rocket Simulation, OpenRocket technical documentation — stability, centre of gravity/pressure and trajectory simulation.
