@@ -1,0 +1,10 @@
+; Dual-Pulse 174mm Custom Solid (60kg Propellant, 4s Boost + 3s Delay + 7s Sustainer)
+O9650 174 2300 P 60.0 78.0 Custom
+0.0 0.0
+0.2 16200.0
+3.8 15800.0
+4.0 0.0
+7.0 0.0
+7.2 10300.0
+13.8 10000.0
+14.0 0.0

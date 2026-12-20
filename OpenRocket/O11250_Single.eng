@@ -1,0 +1,7 @@
+; Single-Stage 174mm Custom Solid (60kg Propellant, 12s Burn)
+O11250 174 2300 P 60.0 78.0 Custom
+0.0 0.0
+0.2 11500.0
+6.0 11250.0
+11.5 11000.0
+12.0 0.0
